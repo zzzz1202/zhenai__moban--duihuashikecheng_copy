@@ -1,0 +1,15 @@
+{
+  "name": "模板--对话式课程的副本",
+  "description": "",
+  "version": "0.0.1",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  }
+}
